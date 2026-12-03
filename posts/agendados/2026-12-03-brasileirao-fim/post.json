@@ -1,0 +1,98 @@
+{
+  "titulo": "Fim do Brasileirão 2026: Libertadores, Sula e rebaixados",
+  "publicar_em": "2026-12-03T16:15:00-03:00",
+  "marcar_imagem": {
+    "01.jpg": [
+      {
+        "username": "flamengo",
+        "x": 0.105,
+        "y": 0.154
+      },
+      {
+        "username": "palmeiras",
+        "x": 0.19,
+        "y": 0.154
+      },
+      {
+        "username": "cruzeiro",
+        "x": 0.276,
+        "y": 0.154
+      },
+      {
+        "username": "fluminensefc",
+        "x": 0.362,
+        "y": 0.154
+      },
+      {
+        "username": "ecbahia",
+        "x": 0.448,
+        "y": 0.154
+      },
+      {
+        "username": "athleticoparanaense",
+        "x": 0.534,
+        "y": 0.154
+      },
+      {
+        "username": "santosfc",
+        "x": 0.619,
+        "y": 0.154
+      },
+      {
+        "username": "vascodagama",
+        "x": 0.791,
+        "y": 0.154
+      },
+      {
+        "username": "atletico",
+        "x": 0.877,
+        "y": 0.154
+      },
+      {
+        "username": "saopaulofc",
+        "x": 0.105,
+        "y": 0.239
+      },
+      {
+        "username": "corinthians",
+        "x": 0.19,
+        "y": 0.239
+      },
+      {
+        "username": "coritiba",
+        "x": 0.276,
+        "y": 0.239
+      },
+      {
+        "username": "ecvitoria",
+        "x": 0.362,
+        "y": 0.239
+      },
+      {
+        "username": "gremio",
+        "x": 0.534,
+        "y": 0.239
+      },
+      {
+        "username": "botafogo",
+        "x": 0.619,
+        "y": 0.239
+      },
+      {
+        "username": "scinternacional",
+        "x": 0.705,
+        "y": 0.239
+      },
+      {
+        "username": "clubedoremo",
+        "x": 0.791,
+        "y": 0.239
+      },
+      {
+        "username": "chapecoensereal",
+        "x": 0.877,
+        "y": 0.239
+      }
+    ]
+  }
+}
