@@ -1,0 +1,88 @@
+{
+  "titulo": "Campeões brasileiros que já caíram (até 2026)",
+  "publicar_em": "2026-12-04T10:01:00-03:00",
+  "marcar_imagem": {
+    "01.jpg": [
+      {
+        "username": "coritiba",
+        "x": 0.273,
+        "y": 0.349
+      },
+      {
+        "username": "sportrecife",
+        "x": 0.392,
+        "y": 0.349
+      },
+      {
+        "username": "athleticoparanaense",
+        "x": 0.273,
+        "y": 0.438
+      },
+      {
+        "username": "ecbahia",
+        "x": 0.392,
+        "y": 0.438
+      },
+      {
+        "username": "vascodagama",
+        "x": 0.512,
+        "y": 0.438
+      },
+      {
+        "username": "botafogo",
+        "x": 0.631,
+        "y": 0.438
+      },
+      {
+        "username": "gremio",
+        "x": 0.273,
+        "y": 0.527
+      },
+      {
+        "username": "palmeiras",
+        "x": 0.273,
+        "y": 0.616
+      },
+      {
+        "username": "fluminensefc",
+        "x": 0.392,
+        "y": 0.616
+      },
+      {
+        "username": "scinternacional",
+        "x": 0.512,
+        "y": 0.616
+      },
+      {
+        "username": "corinthians",
+        "x": 0.273,
+        "y": 0.704
+      },
+      {
+        "username": "atletico",
+        "x": 0.392,
+        "y": 0.704
+      },
+      {
+        "username": "cruzeiro",
+        "x": 0.512,
+        "y": 0.704
+      },
+      {
+        "username": "santosfc",
+        "x": 0.631,
+        "y": 0.704
+      },
+      {
+        "username": "flamengo",
+        "x": 0.273,
+        "y": 0.793
+      },
+      {
+        "username": "saopaulofc",
+        "x": 0.392,
+        "y": 0.793
+      }
+    ]
+  }
+}
