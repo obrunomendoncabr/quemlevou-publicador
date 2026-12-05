@@ -1,0 +1,38 @@
+{
+  "titulo": "Brasileirão 2026 em números",
+  "publicar_em": "2026-12-06T11:17:00-03:00",
+  "marcar_imagem": {
+    "01.jpg": [
+      {
+        "username": "flamengo",
+        "x": 0.125,
+        "y": 0.181
+      },
+      {
+        "username": "palmeiras",
+        "x": 0.275,
+        "y": 0.181
+      },
+      {
+        "username": "santosfc",
+        "x": 0.425,
+        "y": 0.181
+      },
+      {
+        "username": "coritiba",
+        "x": 0.575,
+        "y": 0.181
+      },
+      {
+        "username": "chapecoensereal",
+        "x": 0.725,
+        "y": 0.181
+      },
+      {
+        "username": "athleticoparanaense",
+        "x": 0.875,
+        "y": 0.181
+      }
+    ]
+  }
+}
