@@ -1,0 +1,26 @@
+{
+  "titulo": "Top 5 · Campeonato Paranaense",
+  "publicar_em": "2026-12-10T16:00:00-03:00",
+  "tipo": "feed",
+  "marcar_imagem": {
+    "01.jpg": [
+      {
+        "username": "coritiba",
+        "x": 0.224,
+        "y": 0.307
+      },
+      {
+        "username": "athleticoparanaense",
+        "x": 0.224,
+        "y": 0.432
+      }
+    ]
+  },
+  "colaboradores": [
+    "coritiba",
+    "athleticoparanaense"
+  ],
+  "publicado_em": "2026-12-10T19:02:35+00:00",
+  "media_id": "18353166934248831",
+  "link": "https://www.instagram.com/p/Dgx29hOl0Pw/"
+}
