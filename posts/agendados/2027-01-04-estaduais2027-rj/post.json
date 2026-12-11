@@ -1,0 +1,29 @@
+{
+ "titulo": "Estaduais 2027 · Campeonato Carioca (carrossel)",
+ "publicar_em": "2027-01-04T11:01:00-03:00",
+ "tipo": "feed",
+ "marcar_imagem": {
+  "03.jpg": [
+   {
+    "username": "flamengo",
+    "x": 0.5,
+    "y": 0.32
+   },
+   {
+    "username": "vascodagama",
+    "x": 0.5,
+    "y": 0.449
+   },
+   {
+    "username": "botafogo",
+    "x": 0.772,
+    "y": 0.65
+   },
+   {
+    "username": "fluminensefc",
+    "x": 0.228,
+    "y": 0.778
+   }
+  ]
+ }
+}

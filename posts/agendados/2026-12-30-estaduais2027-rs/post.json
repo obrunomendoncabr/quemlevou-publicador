@@ -1,0 +1,24 @@
+{
+ "titulo": "Estaduais 2027 · Campeonato Gaúcho (carrossel)",
+ "publicar_em": "2026-12-30T11:02:00-03:00",
+ "tipo": "feed",
+ "marcar_imagem": {
+  "03.jpg": [
+   {
+    "username": "gremio",
+    "x": 0.5,
+    "y": 0.32
+   },
+   {
+    "username": "scinternacional",
+    "x": 0.5,
+    "y": 0.65
+   },
+   {
+    "username": "ecjuventude",
+    "x": 0.772,
+    "y": 0.65
+   }
+  ]
+ }
+}

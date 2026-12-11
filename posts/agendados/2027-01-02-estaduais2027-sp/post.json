@@ -1,0 +1,29 @@
+{
+ "titulo": "Estaduais 2027 · Campeonato Paulista (carrossel)",
+ "publicar_em": "2027-01-02T11:01:00-03:00",
+ "tipo": "feed",
+ "marcar_imagem": {
+  "03.jpg": [
+   {
+    "username": "corinthians",
+    "x": 0.602,
+    "y": 0.324
+   },
+   {
+    "username": "palmeiras",
+    "x": 0.398,
+    "y": 0.605
+   },
+   {
+    "username": "santosfc",
+    "x": 0.398,
+    "y": 0.746
+   },
+   {
+    "username": "saopaulofc",
+    "x": 0.806,
+    "y": 0.746
+   }
+  ]
+ }
+}
